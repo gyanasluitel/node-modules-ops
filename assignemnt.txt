@@ -1,0 +1,7 @@
+Create a simple calculator that takes 2 numbers as inputs & performs addition, division, subtraction, multiplcation
+
+- Use readline & other promises Node module function
+- All the four operations should be defined as modules in a separate file
+- Use chalk to make colorful in console
+- All operations should be logged in a separate file
+- THe saved logged file should again be read & output in the terminal.

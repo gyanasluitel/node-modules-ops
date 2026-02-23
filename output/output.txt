@@ -1,0 +1,10 @@
+Enter 1st number:
+-> 100
+Enter 2nd number:
+--> 50 
+
+Addition: 150
+Subtraction: 50
+Multiply: 5000
+Divide: 2
+
